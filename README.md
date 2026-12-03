@@ -1,4 +1,4 @@
-# Designing-Simulation-of-2-Bit-Multiplier-Circuit
+# Designing & Simulation of 2-Bit Multiplier Circuit
 
 ### Why did I start with a 2-bit multiplier?
 
@@ -19,7 +19,7 @@ And produces a 4-bit product -
 
 - P = P3 P2 P1 P0
 
-Instead of using a predefined multiplier component, I designed it using individual logic gates and half adders in Logisim Evolution.
+Instead of using a predefined multiplier component, I designed it using individual logic gates and half adder logic.
 
 ## Working Principle
 
@@ -80,7 +80,6 @@ After simplification:
 
 ## See the Video Explanation -
 
-### 1. Design Process
 <p align="center">
   <a href="https://youtube.com/shorts/jajkBz97u60?feature=share">
     <img src="Design_Thumbnail.jpeg"
@@ -89,9 +88,6 @@ After simplification:
       height = "500">
   </a>
 </p>
-
-### 2. Logisim Evolution Simulation
-[![2-Bit Multiplier Simulation](Images/simulation_thumbnail.png)](YOUR_SECOND_VIDEO_LINK)
 
 ## Boolean Expression Derivation
 
@@ -109,32 +105,22 @@ This helped me simplify the output functions independently and compare them with
 
 Both approaches led to the same final output functions.
 
-## Truth Table and Verification
-
-Since there are four input variables, the circuit has:
-
-2⁴ = 16 possible input combinations.
-
-I used the Test Vector feature in Logisim Evolution to verify the circuit against all 16 combinations.
-
-**Simulation Result:**
-- Total test cases: 16
-- Passed: 16
-- Failed: 0
-
 ## Tools Used
 
-- Logisim Evolution – Circuit design and simulation
 - Boolean Algebra – Expression derivation
 - Karnaugh Maps – Boolean simplification
-- Test Vectors – Functional verification
 
 ## What Comes Next?
 
-This 2-bit multiplier is not the final destination. It is my starting point for the original 4-bit multiplier assignment.
+I'm gonna simulate the same circuit in Logisim Evolution. It is my starting point for the original 4-bit multiplier assignment.
 
 Before increasing the number of input bits, I wanted to become comfortable with the complete process: partial products, addition stages, Boolean expressions, K-maps, circuit implementation and verification.
 
 The next step is to apply this understanding to a 4-bit multiplier.
+
+## See Full Detailed Implementation
+
+
+## If you find this project useful, a star ⭐ on my repository would be memorable for me.
 
 ---
