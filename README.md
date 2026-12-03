@@ -120,6 +120,7 @@ The next step is to apply this understanding to a 4-bit multiplier.
 
 ## See Full Detailed Implementation
 
+[Hit Me Hard :wink:](Multiplier.pdf)
 
 ## If you find this project useful, a star ⭐ on my repository would be memorable for me.
 
