@@ -80,9 +80,24 @@ After simplification:
 
 ## See the Video Explanation -
 
+### 1. Design Process -
+
 <p align="center">
   <a href="https://youtube.com/shorts/jajkBz97u60?feature=share">
     <img src="Design_Thumbnail.jpeg"
+         alt="2-Bit Multiplier Design Demonstration"
+         width="500"
+      height = "500">
+  </a>
+</p>
+
+
+
+### 2. Logisim Evolution Simulation -
+
+<p align="center">
+  <a href="https://youtu.be/GWDKCwOqIcU">
+    <img src="Simulation_thumbnail.png"
          alt="2-Bit Multiplier Design Demonstration"
          width="500"
       height = "500">
@@ -105,14 +120,27 @@ This helped me simplify the output functions independently and compare them with
 
 Both approaches led to the same final output functions.
 
+## Truth Table and Verification
+
+Since there are four input variables, the circuit has, 2⁴ = 16 possible input combinations.
+
+I used the Test Vector feature in Logisim Evolution to verify the circuit against all 16 combinations.
+
+**Simulation Result:**
+- Total test cases: 16
+- Passed: 16
+- Failed: 0
+
 ## Tools Used
 
+- Logisim Evolution – Circuit design and simulation
 - Boolean Algebra – Expression derivation
 - Karnaugh Maps – Boolean simplification
+- Test Vectors – Functional verification
 
 ## What Comes Next?
 
-I'm gonna simulate the same circuit in Logisim Evolution. It is my starting point for the original 4-bit multiplier assignment.
+This 2-bit multiplier is not the final destination. It is my starting point for the original 4-bit multiplier assignment.
 
 Before increasing the number of input bits, I wanted to become comfortable with the complete process: partial products, addition stages, Boolean expressions, K-maps, circuit implementation and verification.
 
