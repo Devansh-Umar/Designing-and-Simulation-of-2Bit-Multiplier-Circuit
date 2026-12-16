@@ -92,13 +92,24 @@ After simplification:
 </p>
 
 
-
 ### 2. Logisim Evolution Simulation -
 
 <p align="center">
   <a href="https://youtu.be/GWDKCwOqIcU">
     <img src="Simulation_thumbnail.png"
-         alt="2-Bit Multiplier Design Demonstration"
+         alt="Logisim Simulation"
+         width="500"
+      height = "500">
+  </a>
+</p>
+
+
+### 3. LTspice Simulation -
+
+<p align="center">
+  <a href="#">
+    <img src="Ltspice_Schematic.png"
+         alt="LTspice Simulation"
          width="500"
       height = "500">
   </a>
